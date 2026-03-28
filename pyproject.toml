@@ -7,7 +7,7 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.12"
-cryptography = "^43.0.1"
+cryptography = "^46.0.6"
 pyjson5 = "^1.6.6"
 pyotp = "^2.9.0"
 qrcode = "^7.4.2"
